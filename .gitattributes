@@ -1,0 +1,16 @@
+# Normalise line endings: stored as LF in the repo, checked out as the OS prefers
+* text=auto
+
+# Windows-only files keep CRLF
+*.sln	text eol=crlf
+*.slnx	text eol=crlf
+*.ps1	text eol=crlf
+
+# Shell scripts must be LF or they fail on Linux (Docker, Github Actions)
+
+*.sh	text eol=lf
+
+# Binary files: never touch them
+*.png	binary
+*.jpg	binary
+*.pdf	binary
