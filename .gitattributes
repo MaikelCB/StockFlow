@@ -12,5 +12,5 @@
 
 # Binary files: never touch them
 *.png	binary
-*.png	binary
-*.png	binary
+*.jpg	binary
+*.pdf	binary
